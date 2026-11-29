@@ -98,7 +98,7 @@ Pay per event on Apify, billed to your Apify account. Prices in USD.
 
 | Event | Free plan | Bronze | Silver | Gold |
 |---|---|---|---|---|
-| `ad-found`, per ad row returned | $0.002 | $0.0019 | $0.0018 | $0.0017 |
+| `ad-found`, per ad row returned | $0.0015 | $0.001425 | $0.00135 | $0.001275 |
 | `company-summary`, per input with ads | $0.003 | $0.00285 | $0.0027 | $0.00255 |
 | `apify-actor-start`, per run start | $0.0005 | $0.0005 | $0.0005 | $0.0005 |
 
