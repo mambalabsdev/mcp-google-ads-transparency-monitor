@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-google-ads-transparency-monitor"
+        "@mambalabsdev/mcp-google-ads-transparency-monitor@1.0.4"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
