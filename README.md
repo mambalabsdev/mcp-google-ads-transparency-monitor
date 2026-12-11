@@ -4,7 +4,7 @@
 
 <a href="https://mcprush.com/to/google-ads-transparency-monitor-mcp?ref=badge"><img width="380" height="200" src="https://mcprush.com/badge/google-ads-transparency-monitor-mcp/card.svg" alt="Google Ads Transparency Monitor MCP server" /></a>
 
-An MCP server for the Mamba Labs [Google Ads Transparency Center Scraper by Domain](https://apify.com/mambalabs/google-ads-transparency-monitor) actor on Apify. Give it a company domain or an advertiser name. Each run reads Google's public Ads Transparency Center and returns one row per ad, with the format, first and last shown dates, a creative link, and the ad's page, plus a company summary row with Google's total ad count band.
+An MCP server for the Mamba Labs [Google Ads Transparency Center Scraper by Domain](https://apify.com/mambalabs/google-ads-transparency-monitor) actor on Apify. Give it a company domain or an advertiser name. Each run reads Google's public Ads Transparency Center and returns one row per ad, with the format, first and last shown dates, a creative link, and the ad's page, plus a company summary row with Google's total ad count band and an activity band (heavy, active, light, or dormant).
 
 ## What's Inside
 
@@ -21,7 +21,7 @@ An MCP server for the Mamba Labs [Google Ads Transparency Center Scraper by Doma
 
 ## What it does
 
-List the Google ads a company runs. Give a company domain (for example stripe.com) or an advertiser name, or lists of either. You get one row per ad with the advertiser, ad ID, format (text, image, or video), first and last shown dates, a creative link, and the ad's Transparency Center page, plus one summary row per input that says whether the company runs Google ads, how many (Google's own count band, for example 8,000 to 9,000), and in which formats. Rows with no ads, blocked requests, or a changed Google page come back free with a `row_status` saying so.
+List the Google ads a company runs. Give a company domain (for example stripe.com) or an advertiser name, or lists of either. You get one row per ad with the advertiser, ad ID, format (text, image, or video), first and last shown dates, a creative link, and the ad's Transparency Center page, plus one summary row per input that says whether the company runs Google ads, how many (Google's own count band, for example 8,000 to 9,000), in which formats, and how active it is now: ads started in the last 30 days, shown in the last 7, typical run length, video share, and an `activity_band`. Rows with no ads, blocked requests, or a changed Google page come back free with a `row_status` saying so.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
